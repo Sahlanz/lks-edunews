@@ -28,7 +28,9 @@ jobs:
         run: |
           zip -r edunews-deploy.zip . \
             --exclude "*.git*" \
-            --exclude ".github/*"
+            --exclude ".github/*" \
+            --exclude "node_modules/*"
+          
 
       - name: Upload ke S3
         run: |
